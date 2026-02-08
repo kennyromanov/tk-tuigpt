@@ -39,6 +39,15 @@ cp .env.example build/.env
 
 💡 Type a prompt and press Enter. Use Ctrl+C to exit.
 
+## Troubleshooting
+
+- _"Unable to get response: The API key is not set"_:  
+  ✅ **Ensure** `build/.env` exists and contains a valid key.
+- CMake can't find packages:  
+  ✅ **Verify** the vcpkg toolchain path and re-run configure.
+- `libcurl` errors at link time:  
+  ✅ **Install** `libcurl` via vcpkg or disable curl usage in your build setup.
+
 ---
 
 **TUI GPT (Pet Project)**  
